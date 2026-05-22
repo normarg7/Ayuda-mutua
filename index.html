@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fundación Ayuda Mutua</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+ <header>
+  <img src="fundacion.png" alt="Fundación Ayuda Mutua" class="logo">
+  <h1>Fundación Ayuda Mutua</h1>
+  <p>Apoyando a la comunidad con solidaridad, compromiso y esperanza</p>
+</header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#programas">Programas</a>
+    <a href="#eventos-recaudar">Eventos para recaudar</a>
+    <a href="#donaciones">Donaciones</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section class="hero" id="inicio">
+    <h2>Juntos podemos transformar vidas</h2>
+    <p>
+      La Fundación Ayuda Mutua es una institución sin fines de lucro dedicada a administrar fondos,
+      apoyar programas sociales y brindar ayuda a personas y familias en situación vulnerable.
+    </p>
+  </section>
+
+  <section id="nosotros">
+    <h2>¿Quiénes somos?</h2>
+    <div class="about">
+      <p>
+        La Fundación Ayuda Mutua tiene como objetivo gestionar y administrar recursos destinados
+        a distintos programas de apoyo y bienestar social, como entrega de alimentos, talleres,
+        círculos de lectura, albergue temporal y eventos comunitarios.
+      </p>
+    </div>
+  </section>
+
+<section id="programas">
+  <h2>Nuestros programas</h2>
+
+  <div class="cards"> 
+
+    <div class="card" onclick="mostrarPrograma('lectura')">
+      <img src="circulo_lectura.jpg" alt="Círculo de lectura" class="img-card">
+      <h3>Círculo de lectura</h3>
+      <p>Apoyo a niños con rezago educativo.</p>
+    </div>
+
+    <div class="card" onclick="mostrarPrograma('alimentos')">
+      <img src="entrega-despensa.jpeg" alt="Entrega de alimentos" class="img-card">
+      <h3>Entrega de alimentos</h3>
+      <p>Distribución de despensas y alimentos.</p>
+    </div>
+
+    <div class="card" onclick="mostrarPrograma('oficios')">
+      <img src="TALLERES-DE-OFICIO.jpg" alt="Talleres de oficios" class="img-card">
+      <h3>Talleres de oficios</h3>
+      <p>Capacitación en actividades productivas.</p>
+    </div>
+
+    <div class="card" onclick="mostrarPrograma('albergue')">
+      <img src="Albergue-Temporalj.jpeg" alt="Albergue temporal" class="img-card">
+      <h3>Albergue temporal</h3>
+      <p>Apoyo a familiares de pacientes.</p>
+    </div>
+
+  </div>
+
+</section>
+
+  <section id="eventos-recaudar">
+  <h2>Eventos para recaudar fondos</h2>
+  <p class="intro">
+    La Fundación Ayuda Mutua organiza eventos comunitarios para obtener recursos y continuar apoyando sus programas sociales.
+  </p>
+
+  <div class="cards eventos-lista">
+    <div class="card evento">
+       <img src="bazar.jpg" alt="Bazar solidario" class="img-card">
+      <h3>Bazar solidario</h3>
+      <p>Venta de ropa, juguetes, libros y artículos donados.</p>
+      <p><strong>Fecha:</strong> 15 de junio de 2026</p>
+      <p><strong>Horario:</strong> 10:00 a.m. - 4:00 p.m.</p>
+      <p><strong>Lugar:</strong> Instalaciones de la fundación</p>
+      <p><strong>Cupo:</strong> 100 personas</p>
+    </div>
+
+    <div class="card evento">  
+     <img src="kermese.jpg" alt="Bazar solidario" class="img-card">
+      <h3>Kermés comunitaria</h3>
+      <p>Venta de comida, juegos, rifas y actividades familiares.</p>
+      <p><strong>Fecha:</strong> 22 de junio de 2026</p>
+      <p><strong>Horario:</strong> 12:00 p.m. - 6:00 p.m.</p>
+      <p><strong>Lugar:</strong> Patio comunitario</p>
+      <p><strong>Cupo:</strong> 150 personas</p>
+    </div>
+
+    <div class="card evento">
+     <img src="rifa.jpg" alt="Bazar solidario" class="img-card">
+      <h3>Rifa con causa</h3>
+      <p>Sorteo de productos donados por patrocinadores.</p>
+      <p><strong>Fecha:</strong> 30 de junio de 2026</p>
+      <p><strong>Horario:</strong> 5:00 p.m.</p>
+      <p><strong>Lugar:</strong> Fundación Ayuda Mutua</p>
+      <p><strong>Cupo:</strong> 200 boletos</p>
+    </div>
+  </div>
+</section>
+
+  <section id="donaciones">
+    <h2>Apoya nuestra causa</h2>
+    <div class="donaciones">
+      <p>Puedes donar dinero, productos, alimentos, ropa, libros o tu tiempo como voluntario.</p>
+      <a href="#contacto" class="boton">Quiero ayudar</a>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form id="formulario">
+      <label>Nombre</label>
+      <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+      <label>Correo</label>
+      <input type="email" id="correo" placeholder="ejemplo@correo.com">
+
+      <label>Mensaje</label>
+      <textarea id="mensaje" placeholder="Escribe tu mensaje"></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="respuesta"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Fundación Ayuda Mutua</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
